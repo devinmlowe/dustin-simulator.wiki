@@ -1,16 +1,30 @@
-# Dustin Simulator — Wiki
+# Dustin Simulator Wiki
 
-**A first-person browser game about a tall, curmudgeonly redhead in technical theatre. Published by blonchmaid.**
+*A first-person sandbox about one long load-in day at the Plimpton Civic Playhouse.*
 
-Play it: https://devinmlowe.github.io/dustin-simulator/
+This wiki has three parts. Pick the one for what you came to do.
 
-This wiki is a placeholder. Planned pages:
+| Section | For | What is in it |
+| --- | --- | --- |
+| [How to Play](How-to-Play) | Players | Controls, the to-do list, talking to people, the games inside the game. Spoiler-light. |
+| [Story](Story) | Writers, and anyone running the day like a dungeon master | Every storyline, when it happens, how the storylines change each other, and every ending. **Spoilers, collapsed.** |
+| [Mechanics](Mechanics) | Developers | How the game is built: architecture, data files, systems, build and release. |
 
-- [x] Home
-- [ ] Lore (the origin myth, Dustin Facts, epithets)
-- [ ] Characters (the cast, the dogs)
-- [ ] Mechanics (rage, wanted level, errands, the meetings)
-- [ ] The Marquee (show titles and headliners, rotating)
-- [ ] Development (repo layout, smoke tests, CI)
+## Start here
 
-Ask in the issues if something you need is not here yet.
+- New to the game: [[Getting Started|Getting-Started]]
+- Want the shape of the day without spoilers: [[The Day|The-Day]]
+- Want everything that happens, in order: [[Timeline]]
+- Want to change what people say: [[Data Files|Data-Files]]
+- Want the legend of the man himself: [[Lore]]
+- Want to know how this wiki is kept: [[About This Wiki|About-This-Wiki]]
+
+## Play
+
+The game runs in a web browser as a single HTML file: <https://devinmlowe.github.io/dustin-simulator/>
+
+<!-- backlinks:start -->
+## Linked from
+
+- [[About This Wiki|About-This-Wiki]]
+<!-- backlinks:end -->
