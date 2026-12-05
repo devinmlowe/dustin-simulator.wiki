@@ -171,8 +171,10 @@ The casino is not a game you can play. It is an argument with tonight's headline
 
 - [[Achievements]]
 - [[Controls]]
+- [[Endings]]
 - [[Getting Started|Getting-Started]]
 - [[How to Play|How-to-Play]]
 - [[The Quiet One|The-Quiet-One]]
 - [[The To-Do List and Map|The-To-Do-List-and-Map]]
+- [[Timeline]]
 <!-- backlinks:end -->
