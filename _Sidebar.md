@@ -52,4 +52,4 @@
 - [[Design Notes|Design-Notes]]
   - [[Email and HR|Email-and-HR]]
 
-[[Lore]] · [[About This Wiki|About-This-Wiki]]
+[[About This Wiki|About-This-Wiki]]

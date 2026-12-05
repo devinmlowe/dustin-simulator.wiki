@@ -16,7 +16,6 @@ This wiki has three parts. Pick the one for what you came to do.
 - Want the shape of the day without spoilers: [[The Day|The-Day]]
 - Want everything that happens, in order: [[Timeline]]
 - Want to change what people say: [[Data Files|Data-Files]]
-- Want the legend of the man himself: [[Lore]]
 - Want to know how this wiki is kept: [[About This Wiki|About-This-Wiki]]
 
 ## Play
