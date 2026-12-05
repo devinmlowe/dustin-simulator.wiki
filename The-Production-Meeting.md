@@ -26,7 +26,7 @@ Everyone at the table is simply there when it starts ("Meetings do that."). Dust
 6. Bartholomew: "Dustin, you've been quiet. I'm going to take that as enthusiasm."
 7. Marge: "Great meeting. Let's schedule a follow-up to discuss what we decided. Which was nothing."
 
-Coffee (E): three sips. A sip in the quiet between lines takes the edge off. A sip while somebody is talking gets him called out ("Dustin. We can all hear you slurping."), which costs patience and adds a line. The meeting hurts the same on every day: the loop's growing stupidity does not apply.
+Coffee (E): three sips, or two on a day HR has written him up ([[The HR File|The-HR-File]]). A sip in the quiet between lines takes the edge off. A sip while somebody is talking gets him called out ("Dustin. We can all hear you slurping."), which costs patience and adds a line. The meeting hurts the same on every day: the loop's growing stupidity does not apply.
 
 </details>
 
@@ -73,6 +73,7 @@ The meeting can be started again after a walkout, and sitting through it then cl
 - [[Story]]
 - [[Storylines]]
 - [[Talking to People|Talking-to-People]]
+- [[The HR File|The-HR-File]]
 - [[Timeline]]
 - [[To The End|To-The-End]]
 <!-- backlinks:end -->
