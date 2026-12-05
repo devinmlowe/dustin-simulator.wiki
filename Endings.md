@@ -39,11 +39,13 @@ Sources: `ENDING`, `showCard()`, `TIERS`, `THANKS`, `SEEN` and `REPORT` in `src/
 | 3 | "Nobody put the ghost light out. Something in the dark had the stage to itself." | ghost job not done | [Three Small Things](Three-Small-Things) |
 | 3 | "Three pigeons watched from the catwalk. One of them left a review." | pigeons job not done | — |
 | 3 | "A follow-up meeting has been scheduled about the meeting Dustin left…" | walked out of the meeting | [The Production Meeting](The-Production-Meeting) |
+| 3 | "Dustin replied all. It has been printed and put up in the green room." | at least one Reply All today | [The Inbox](The-Inbox) |
 | 2 | "Ms. {last} tipped the dealers. There were dealers. Deb had made them vests." | `casino = house` | [The Casino](The-Casino) |
 | 2 | "The cast found the stage on the first try, having been thrown off it that afternoon." | actors job done | — |
 | 2 | "Dustin had fifteen seconds to himself today. He is still thinking about them." | break job done | — |
 | 2 | "Every errand was handled. Three more arrived during the bows." | every errand done | [Errand Catalogue](Errand-Catalogue) |
 | 2 | "Four dogs live in the technical director's office now…" | pack done, dogs not invited | [The Dog Situation](The-Dog-Situation) |
+| 2 | "Dustin answered every email that needed an answer. Nobody noticed. That is how you know." | every email that wanted an answer and had arrived got a Reply | [The Inbox](The-Inbox) |
 | 1 | "Kyle coiled one cable correctly. He does not know which one." | cable job done | — |
 | 1 | "The ghost light stayed on all night. It had notes." | ghost job done | [Three Small Things](Three-Small-Things) |
 | 1 | "Ms. {last} played to a full house and tipped the 'dealers' forty dollars each." | diva job done with no `casino` flag (only from saves older than the casino storyline) | [The Casino](The-Casino) |
