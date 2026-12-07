@@ -22,6 +22,7 @@ What is kept in local storage and what a new day resets.
 ## Linked from
 
 - [[Architecture]]
+- [[HR File System|HR-File-System]]
 - [[Mechanics]]
 - [[Settings and AI Lines|Settings-and-AI-Lines]]
 - [[Story Flags|Story-Flags]]

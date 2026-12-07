@@ -22,6 +22,7 @@ src/game/errands.js: how errands become available, advance and finish.
 <!-- backlinks:start -->
 ## Linked from
 
+- [[Email System|Email-System]]
 - [[Errand Catalogue|Errand-Catalogue]]
 - [[Errands and the Notebook|Errands-and-the-Notebook]]
 - [[Mechanics]]
