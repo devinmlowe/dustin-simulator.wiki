@@ -2,7 +2,7 @@
 
 # Interactions
 
-How the storylines change each other. The matrix gives the shape; the list below it explains each link. Each storyline page has the same information from its own side.
+How the storylines change each other. For the same links as diagrams, see [[Plot Map|Plot-Map]]. The matrix gives the shape; the list below it explains each link. Each storyline page has the same information from its own side.
 
 <details>
 <summary>Spoiler: the matrix</summary>
@@ -115,6 +115,7 @@ Each link is cited on the storyline page it belongs to. Cross-storyline reads ar
 <!-- backlinks:start -->
 ## Linked from
 
+- [[Plot Map|Plot-Map]]
 - [[Story]]
 - [[Storylines]]
 - [[The Cosmic Landfill|The-Cosmic-Landfill]]

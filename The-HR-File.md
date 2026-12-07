@@ -149,6 +149,7 @@ The design this was built from: [[HR as a boss|Email-and-HR-HR-Boss]] in the des
 - [[Interactions]]
 - [[Marge]]
 - [[Patience and Meltdowns|Patience-and-Meltdowns]]
+- [[Plot Map|Plot-Map]]
 - [[Story]]
 - [[Story: lines, flags and ending cards|Email-and-HR-Story]]
 - [[Storylines]]

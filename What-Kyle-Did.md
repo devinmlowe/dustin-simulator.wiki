@@ -129,6 +129,7 @@ A thread is never an obstacle: nothing else waits on it.
 - [[Ghost Light|Ghost-Light]]
 - [[Interactions]]
 - [[Kyle]]
+- [[Plot Map|Plot-Map]]
 - [[Story]]
 - [[Story Open Questions|Story-Open-Questions]]
 - [[Storylines]]

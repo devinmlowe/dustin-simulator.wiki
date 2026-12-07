@@ -104,6 +104,7 @@ Reading the binder before the errand exists only shows: "Ninety-four pages. It i
 - [[Errand Catalogue|Errand-Catalogue]]
 - [[Interactions]]
 - [[Marge]]
+- [[Plot Map|Plot-Map]]
 - [[Story]]
 - [[Storylines]]
 - [[The HR File|The-HR-File]]

@@ -98,5 +98,6 @@ The marquee and the headliner's name are drawn fresh every time the game loads. 
 ## Linked from
 
 - [[Dustin Simulator Wiki|Home]]
+- [[Plot Map|Plot-Map]]
 - [[Story]]
 <!-- backlinks:end -->

@@ -15,6 +15,7 @@ This wiki has three parts. Pick the one for what you came to do.
 - New to the game: [[Getting Started|Getting-Started]]
 - Want the shape of the day without spoilers: [[The Day|The-Day]]
 - Want everything that happens, in order: [[Timeline]]
+- Want every storyline as a diagram, branches and all: [[Plot Map|Plot-Map]] (spoilers)
 - Want to change what people say: [[Data Files|Data-Files]]
 - Want to know how this wiki is kept: [[About This Wiki|About-This-Wiki]]
 

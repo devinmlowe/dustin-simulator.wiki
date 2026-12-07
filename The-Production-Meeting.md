@@ -73,6 +73,7 @@ The meeting can be started again after a walkout, and sitting through it then cl
 - [[Interactions]]
 - [[Marge]]
 - [[NPCs and Dialogue|NPCs-and-Dialogue]]
+- [[Plot Map|Plot-Map]]
 - [[Story]]
 - [[Storylines]]
 - [[Talking to People|Talking-to-People]]

@@ -103,6 +103,7 @@ Done: "He set up a rule. It is the wrong rule."
 - [[Errand Catalogue|Errand-Catalogue]]
 - [[Interactions]]
 - [[Other Dustin|Other-Dustin]]
+- [[Plot Map|Plot-Map]]
 - [[Story]]
 - [[Storylines]]
 - [[The Inbox|The-Inbox]]

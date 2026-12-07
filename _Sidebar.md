@@ -14,6 +14,7 @@
 **[[Story]]** *(spoilers)*
 - [[The Day|The-Day]]
 - [[Timeline]]
+- [[Plot Map|Plot-Map]]
 - [[Interactions]]
 - [[Storylines]]
   - [[What Kyle Did|What-Kyle-Did]]

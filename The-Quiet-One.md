@@ -101,6 +101,7 @@ There is no wrong answer in Lou's storyline. The only way to miss it is not to g
 - [[Errand Catalogue|Errand-Catalogue]]
 - [[Interactions]]
 - [[Lou]]
+- [[Plot Map|Plot-Map]]
 - [[Story]]
 - [[Storylines]]
 - [[The Casino|The-Casino]]

@@ -359,6 +359,7 @@ Afterwards the loop goes on. THE THEORY keeps its evidence and gains a last line
 - [[Achievements]]
 - [[Endings]]
 - [[Interactions]]
+- [[Plot Map|Plot-Map]]
 - [[Story Flags|Story-Flags]]
 - [[Storylines]]
 <!-- backlinks:end -->

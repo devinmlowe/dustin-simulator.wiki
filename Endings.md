@@ -134,6 +134,7 @@ Getting through the day earns *Fine.* (the achievement). See [[Achievements]].
 - [[HR File System|HR-File-System]]
 - [[Interactions]]
 - [[Patience and Meltdowns|Patience-and-Meltdowns]]
+- [[Plot Map|Plot-Map]]
 - [[Story]]
 - [[Story Open Questions|Story-Open-Questions]]
 - [[Story: lines, flags and ending cards|Email-and-HR-Story]]

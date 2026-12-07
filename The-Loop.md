@@ -70,6 +70,7 @@ The thank-yous from [[What Kyle Did|What-Kyle-Did]], [[To The End|To-The-End]], 
 - [[Kyle]]
 - [[Lou]]
 - [[Marge]]
+- [[Plot Map|Plot-Map]]
 - [[Save Data|Save-Data]]
 - [[Story]]
 - [[Story Engine|Story-Engine]]
