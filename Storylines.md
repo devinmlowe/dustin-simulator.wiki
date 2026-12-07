@@ -31,6 +31,10 @@ The game calls these "threads", and the notebook tracks them.
 - [[The Production Meeting|The-Production-Meeting]]: the afternoon meeting, and walking out of it
 - [[The HR File|The-HR-File]]: Dustin's conduct, the presentation, and the escapes
 
+## Planned (not built yet)
+
+- [[The Cosmic Landfill|The-Cosmic-Landfill]]: Dustin has a theory
+
 ## Reference
 
 - [[Errand Catalogue|Errand-Catalogue]]: every errand, who gives it, and what it waits for

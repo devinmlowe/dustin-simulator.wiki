@@ -118,6 +118,7 @@ Getting through the day earns *Fine.* (the achievement). See [[Achievements]].
 - [[Story Open Questions|Story-Open-Questions]]
 - [[Storylines]]
 - [[The Casino|The-Casino]]
+- [[The Cosmic Landfill|The-Cosmic-Landfill]]
 - [[The Dog Situation|The-Dog-Situation]]
 - [[The Headliner|The-Headliner]]
 - [[The HR File|The-HR-File]]

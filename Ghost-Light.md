@@ -35,6 +35,7 @@ The lamp left burning on an empty stage. It has seen every show. "They were all 
 - [[Cast]]
 - [[Endings]]
 - [[Story]]
+- [[The Cosmic Landfill|The-Cosmic-Landfill]]
 - [[The Loop|The-Loop]]
 - [[Three Small Things|Three-Small-Things]]
 - [[What Kyle Did|What-Kyle-Did]]

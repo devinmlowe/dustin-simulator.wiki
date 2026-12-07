@@ -39,5 +39,6 @@ The headliner calls him the pit boss. The board thinks he is the janitor. The do
 
 - [[Cast]]
 - [[Story]]
+- [[The Cosmic Landfill|The-Cosmic-Landfill]]
 - [[The HR File|The-HR-File]]
 <!-- backlinks:end -->
