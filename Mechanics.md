@@ -15,7 +15,7 @@ How Dustin Simulator is built: a three.js and Rapier game, bundled by Vite into 
 | World and presentation | [World and Map](World-and-Map), [Rendering and Look](Rendering-and-Look), [Physics](Physics), [Audio and Voice](Audio-and-Voice) |
 | Online | [AI Improviser](AI-Improviser) |
 | Data | [Save Data](Save-Data) |
-| Shipping | [Build CI and Releases](Build-CI-and-Releases), [Smoke Tests](Smoke-Tests), [Filming Cutscenes](Filming-Cutscenes) |
+| Shipping | [Build CI and Releases](Build-CI-and-Releases), [Smoke Tests](Smoke-Tests), [Filming Cutscenes](Filming-Cutscenes), [Issue Pipeline](Issue-Pipeline) |
 | Design notes | [Design Notes](Design-Notes): [Email and HR](Email-and-HR), the design the email and HR systems were built from |
 
 ## See also

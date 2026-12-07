@@ -50,4 +50,5 @@ Run it after adding, renaming or relinking a page, and commit what it changes. `
 
 - [[Build, CI and Releases|Build-CI-and-Releases]]
 - [[Dustin Simulator Wiki|Home]]
+- [[Issue Pipeline|Issue-Pipeline]]
 <!-- backlinks:end -->

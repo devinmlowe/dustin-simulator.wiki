@@ -23,6 +23,7 @@ How a change gets from a branch to GitHub Pages and a release.
 ## Linked from
 
 - [[About This Wiki|About-This-Wiki]]
+- [[Issue Pipeline|Issue-Pipeline]]
 - [[Mechanics]]
 - [[Smoke Tests|Smoke-Tests]]
 <!-- backlinks:end -->

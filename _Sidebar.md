@@ -50,6 +50,7 @@
 - [[Save Data|Save-Data]]
 - [[Build CI and Releases|Build-CI-and-Releases]]
 - [[Smoke Tests|Smoke-Tests]]
+- [[Issue Pipeline|Issue-Pipeline]]
 - [[Design Notes|Design-Notes]]
   - [[Email and HR|Email-and-HR]]
 
