@@ -22,6 +22,7 @@ The lamp left burning on an empty stage. It has seen every show. "They were all 
 - Asks for three small things and says thank you: [[Three Small Things|Three-Small-Things]].
 - Knows what Kyle did to the fog machine: [[What Kyle Did|What-Kyle-Did]].
 - **The only one who knows the day is repeating**, and says so: [[The Loop|The-Loop]].
+- **Hears the theory out**, on its mark, at stage 4, and answers it: it is a set. [[The Cosmic Landfill|The-Cosmic-Landfill]] (*Struck at Nine*).
 
 </details>
 

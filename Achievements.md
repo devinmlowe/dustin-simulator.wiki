@@ -104,8 +104,9 @@ How the HR file fills up is on [[Patience and Meltdowns|Patience-and-Meltdowns]]
 - *Lord Of The Fleas*
 - *Over Commits To The Bit*
 - *Event Horizon*
+- *The Set Remembers*
 
-Four of them are about the dogs: see [[The Dog Situation|The-Dog-Situation]]. *Seen* is about an ending: see [[Endings]]. *Over Commits To The Bit* and *Event Horizon* are the two ways a presentation at The Dead Mic can end: see [[The Cosmic Landfill|The-Cosmic-Landfill]].
+Four of them are about the dogs: see [[The Dog Situation|The-Dog-Situation]]. *Seen* is about an ending: see [[Endings]]. *Over Commits To The Bit* and *Event Horizon* are the two ways a presentation at The Dead Mic can end, and *The Set Remembers* is presenting it to the ghost light instead: see [[The Cosmic Landfill|The-Cosmic-Landfill]].
 
 </details>
 
