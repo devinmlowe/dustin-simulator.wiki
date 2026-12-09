@@ -29,6 +29,7 @@ src/game/story.js and threads.js: acts, flags, thank-yous, and the repeating day
 - [[Data Files|Data-Files]]
 - [[Errand System|Errand-System]]
 - [[Mechanics]]
+- [[NPC Brain|NPC-Brain]]
 - [[Save Data|Save-Data]]
 - [[Story Flags|Story-Flags]]
 <!-- backlinks:end -->

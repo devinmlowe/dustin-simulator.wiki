@@ -47,6 +47,7 @@
 - [[Physics]]
 - [[Audio and Voice|Audio-and-Voice]]
 - [[AI Improviser|AI-Improviser]]
+- [[NPC Brain|NPC-Brain]]
 - [[Save Data|Save-Data]]
 - [[Build CI and Releases|Build-CI-and-Releases]]
 - [[Smoke Tests|Smoke-Tests]]

@@ -22,5 +22,6 @@ src/game/llm.js and the Cloudflare relay: optional improvised NPC lines.
 ## Linked from
 
 - [[Mechanics]]
+- [[NPC Brain|NPC-Brain]]
 - [[Settings and AI Lines|Settings-and-AI-Lines]]
 <!-- backlinks:end -->

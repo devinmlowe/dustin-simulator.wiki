@@ -13,7 +13,7 @@ How Dustin Simulator is built: a three.js and Rapier game, bundled by Vite into 
 | Overview | [Architecture](Architecture), [Data Files](Data-Files) |
 | Story and systems | [Story Engine](Story-Engine), [Errand System](Errand-System), [HR File System](HR-File-System), [Email System](Email-System), [Dog System](Dog-System), [NPCs and Dialogue](NPCs-and-Dialogue) |
 | World and presentation | [World and Map](World-and-Map), [Rendering and Look](Rendering-and-Look), [Physics](Physics), [Audio and Voice](Audio-and-Voice) |
-| Online | [AI Improviser](AI-Improviser) |
+| Online | [AI Improviser](AI-Improviser), [NPC Brain](NPC-Brain) (experiment) |
 | Data | [Save Data](Save-Data) |
 | Shipping | [Build CI and Releases](Build-CI-and-Releases), [Smoke Tests](Smoke-Tests), [Filming Cutscenes](Filming-Cutscenes), [Issue Pipeline](Issue-Pipeline) |
 | Design notes | [Design Notes](Design-Notes): [Email and HR](Email-and-HR), the design the email and HR systems were built from |
