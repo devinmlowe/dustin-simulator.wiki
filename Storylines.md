@@ -30,10 +30,7 @@ The game calls these "threads", and the notebook tracks them.
 - [[Gets The Credit|Gets-The-Credit]]: Other Dustin
 - [[The Production Meeting|The-Production-Meeting]]: the afternoon meeting, and walking out of it
 - [[The HR File|The-HR-File]]: Dustin's conduct, the presentation, and the escapes
-
-## Partly built
-
-- [[The Cosmic Landfill|The-Cosmic-Landfill]]: Dustin has a theory. The presentation at The Dead Mic and its two endings are built (`src/game/theory.js`); the thread that leads to it is not yet
+- [[The Cosmic Landfill|The-Cosmic-Landfill]]: Dustin has a theory, and presents it (`src/game/evidence.js`, `src/game/theory.js`, `src/game/narrator.js`)
 
 ## Reference
 
